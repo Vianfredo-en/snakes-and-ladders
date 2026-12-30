@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snakes and Ladders</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header>
+        <div>
+          <p class="eyebrow">Pass &amp; Play</p>
+          <h1>Snakes &amp; Ladders</h1>
+        </div>
+        <button id="new-game" type="button" class="secondary">New game</button>
+      </header>
+
+      <section class="game-layout">
+        <div id="board" class="board" aria-label="Snakes and ladders board"></div>
+
+        <aside class="side-panel">
+          <div class="turn-card">
+            <p id="turn-label" class="eyebrow">Current turn</p>
+            <h2 id="turn-name">Player 1</h2>
+            <div id="dice" class="dice" aria-label="Dice">•</div>
+            <button id="roll" type="button" class="primary">Roll dice</button>
+          </div>
+
+          <div class="players" id="players"></div>
+          <div class="history">
+            <h3>Recent moves</h3>
+            <ol id="history"></ol>
+          </div>
+        </aside>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

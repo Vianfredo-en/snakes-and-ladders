@@ -1,0 +1,11 @@
+{
+  "name": "snakes-and-ladders",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli.js",
+    "serve": "node src/server.js",
+    "test": "node --test"
+  }
+}
